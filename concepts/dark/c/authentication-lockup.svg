@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1629" height="256" viewBox="0 0 1629 256" role="img" aria-labelledby="title">
+  <title id="title">Authentication lockup — Cakes at Work</title>
+  <g id="cake" fill="#EF666D"><path fill-rule="evenodd" d="M22 133C62 164 194 164 234 133V199Q229 213 210 221L166 209V238C95 247 22 230 22 201ZM67 180A11 11 0 0 1 89 180V195A11 11 0 0 1 67 195ZM118 183A11 11 0 0 1 140 183V198A11 11 0 0 1 118 198Z"/></g>
+  <g id="flavour" fill="#8AB4FF"><path fill-rule="evenodd" d="M20 28Q76 8 128 34Q180 8 236 28V73C236 135 183 150 141 116Q128 106 115 116C73 150 20 135 20 73ZM52 61Q52 106 105 80Q87 59 52 61ZM204 61Q204 106 151 80Q169 59 204 61Z"/></g>
+  <g id="letters" fill="#FFFFFF" fill-rule="evenodd" transform="translate(279 61) scale(1.35)">
+    <path transform="translate(0 0)" d="M0 100L43 -1H64L107 100H84L75 78H31L22 100ZM39 59H67L53 25Z"/>
+    <path transform="translate(112 0)" d="M0 24H21V66C21 87 50 87 50 66V24H71V100H50V90C35 110 0 104 0 74Z"/>
+    <path transform="translate(190 0)" d="M10 8L31 2.37V24H49V42H31V75Q31 86 48 81V98C29 106 10 100 10 78V42H0V24H10Z"/>
+    <path transform="translate(250 0)" d="M0 -4H21V34C36 14 71 20 71 50V100H50V58C50 37 21 37 21 58V100H0Z"/>
+    <path transform="translate(329 0)" d="M21 69C24 86 45 89 58 76L70 87Q59 101.5 39 101.5C16 101.5 0 86 0 62C0 40 16 22.5 38 22.5C64 22.5 77 43 75 69ZM21 55H54C52 34 24 33 21 55Z"/>
+    <path transform="translate(414 0)" d="M0 24H21V34C36 14 71 20 71 50V100H50V58C50 37 21 37 21 58V100H0Z"/>
+    <path transform="translate(492 0)" d="M10 8L31 2.37V24H49V42H31V75Q31 86 48 81V98C29 106 10 100 10 78V42H0V24H10Z"/>
+    <path transform="translate(550 0)" d="M1 24H22V100H1ZM0 2A11.5 10 0 1 1 23 2A11.5 10 0 1 1 0 2Z"/>
+    <path transform="translate(582 0)" d="M71 36L58 50C44 34 21.5 41 21.5 62C21.5 83 44 90 59 75L71 88C48 115 0 100 0 62C0 24 48 9 71 36Z"/>
+    <path transform="translate(659 0)" d="M4 30Q19 22.5 37 22.5C60 22.5 71 33 71 55V100H50V92Q43 101.5 26 101.5C10 101.5 0 92 0 78C0 61 12 53 31 53Q41 53 50 56C50 39 35 36 10 46ZM50 70Q43 67 34 67C25 67 20 71 20 77C20 90 50 88 50 73Z"/>
+    <path transform="translate(736 0)" d="M10 8L31 2.37V24H49V42H31V75Q31 86 48 81V98C29 106 10 100 10 78V42H0V24H10Z"/>
+    <path transform="translate(794 0)" d="M1 24H22V100H1ZM0 2A11.5 10 0 1 1 23 2A11.5 10 0 1 1 0 2Z"/>
+    <path transform="translate(826 0)" d="M0 62A41 39.5 0 1 0 82 62A41 39.5 0 1 0 0 62ZM21.5 62A19.5 21 0 1 0 60.5 62A19.5 21 0 1 0 21.5 62Z"/>
+    <path transform="translate(917 0)" d="M0 24H21V34C36 14 71 20 71 50V100H50V58C50 37 21 37 21 58V100H0Z"/>
+  </g>
+</svg>

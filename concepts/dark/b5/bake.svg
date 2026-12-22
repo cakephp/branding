@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Bake — The Cake Shop · Slow rise</title>
+  <g id="cake" fill="#EF666D"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V129Q20 106 54 106C78 84 163 75 202 103Q236 103 236 129V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
+  <g id="flavour" fill="#FFAE53"><path fill-rule="evenodd" d="M89 79C23 38 134 42 100 5C181 41 75 50 125 67Q105 70 89 79ZM159 69C122 42 203 40 170 12C238 40 158 54 195 76Q178 71 159 69Z"/></g>
+</svg>

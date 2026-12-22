@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="256" viewBox="0 0 1050 256" role="img" aria-labelledby="title">
+  <title id="title">Chronos lockup — The Cake Shop · Hourglass</title>
+  <g id="cake" fill="#171616"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V112Q20 92 64 79Q48 98 48 129H208Q208 98 192 79Q236 92 236 112V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
+  <g id="flavour" fill="#171616"><path fill-rule="evenodd" d="M68 13H188C188 37 164 48 144 61C164 74 188 85 188 109H68C68 85 92 74 112 61C92 48 68 37 68 13Z"/></g>
+  <g id="letters" fill="#171616" fill-rule="evenodd" transform="translate(279 61) scale(1.35)">
+    <path transform="translate(0 0)" d="M94 15L80 31C59 9 23 19 23 50C23 81 58 92 81 69L95 84C64 119 0 99 0 50C0 1 61 -18 94 15Z"/>
+    <path transform="translate(103 0)" d="M0 -4H21V34C36 14 71 20 71 50V100H50V58C50 37 21 37 21 58V100H0Z"/>
+    <path transform="translate(186 0)" d="M0 24H21V38Q29 21 48 23V45C31 44 21 52 21 72V100H0Z"/>
+    <path transform="translate(237 0)" d="M0 62A41 39.5 0 1 0 82 62A41 39.5 0 1 0 0 62ZM21.5 62A19.5 21 0 1 0 60.5 62A19.5 21 0 1 0 21.5 62Z"/>
+    <path transform="translate(328 0)" d="M0 24H21V34C36 14 71 20 71 50V100H50V58C50 37 21 37 21 58V100H0Z"/>
+    <path transform="translate(408 0)" d="M0 62A41 39.5 0 1 0 82 62A41 39.5 0 1 0 0 62ZM21.5 62A19.5 21 0 1 0 60.5 62A19.5 21 0 1 0 21.5 62Z"/>
+    <path transform="translate(496 0)" d="M2 91L11 77C22 85 43 90 43 80C43 70 3 74 3 47C3 23 31 15 61 31L53 46C41 39 23 35 23 44C23 55 63 50 63 77C63 102 32 110 2 91Z"/>
+  </g>
+</svg>

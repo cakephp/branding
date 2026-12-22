@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1148" height="256" viewBox="0 0 1148 256" role="img" aria-labelledby="title">
+  <title id="title">DebugKit lockup — The Cake Shop · study 2</title>
+  <g id="cake" fill="#171616"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135C20 101 45 77 72 69Q110 114 118 171Q20 166 20 135ZM47 123a13 13 0 1 0 26 0a13 13 0 1 0-26 0ZM138 155C149 107 170 77 184 69Q236 86 236 135V150Q229 164 210 174.38ZM183 123a13 13 0 1 0 26 0a13 13 0 1 0-26 0Z"/></g>
+  <g id="flavour" fill="#171616"><path fill-rule="evenodd" d="M75 48L59 24A12 12 0 0 1 78 10L101 33Q128 21 155 33L178 10A12 12 0 0 1 197 24L181 48Q152 51 128 115Q106 53 75 48Z"/></g>
+  <g id="letters" fill="#171616" fill-rule="evenodd" transform="translate(279 61) scale(1.35)">
+    <path transform="translate(0 0)" d="M0 0H40C73 0 95 21 95 50C95 79 73 100 40 100H0ZM22 20V80H40C83 80 83 20 40 20Z"/>
+    <path transform="translate(101 0)" d="M21 69C24 86 45 89 58 76L70 87Q59 101.5 39 101.5C16 101.5 0 86 0 62C0 40 16 22.5 38 22.5C64 22.5 77 43 75 69ZM21 55H54C52 34 24 33 21 55Z"/>
+    <path transform="translate(186 0)" d="M0 -4H21V34C39 11 81 23 81 62C81 101 40 113 21 90V100H0ZM20.5 62C20.5 90.5 59.5 90.5 59.5 62C59.5 33.5 20.5 33.5 20.5 62Z"/>
+    <path transform="translate(275 0)" d="M0 24H21V66C21 87 50 87 50 66V24H71V100H50V90C35 110 0 104 0 74Z"/>
+    <path transform="translate(355 0)" d="M59 24H80V89C80 127 48 139 6 120L13 104C40 117 59 111 59 91V86C40 108 0 96 0 59C0 22 40 11 59 33ZM21.5 59C21.5 85 59.5 85 59.5 59C59.5 33 21.5 33 21.5 59Z"/>
+    <path transform="translate(449 0)" d="M0 0H22V44L66 0H92L49 43L95 100H68L34 58L22 70V100H0Z"/>
+    <path transform="translate(552 0)" d="M1 24H22V100H1ZM0 2A11.5 10 0 1 1 23 2A11.5 10 0 1 1 0 2Z"/>
+    <path transform="translate(583 0)" d="M10 8L31 2.37V24H49V42H31V75Q31 86 48 81V98C29 106 10 100 10 78V42H0V24H10Z"/>
+  </g>
+</svg>

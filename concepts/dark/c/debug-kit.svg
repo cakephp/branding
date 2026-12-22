@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">DebugKit — Cakes at Work</title>
+  <g id="cake" fill="#EF666D"><path fill-rule="evenodd" d="M22 133C62 164 194 164 234 133V199Q229 213 210 221L166 209V238C95 247 22 230 22 201ZM67 180A11 11 0 0 1 89 180V195A11 11 0 0 1 67 195ZM118 183A11 11 0 0 1 140 183V198A11 11 0 0 1 118 198Z"/></g>
+  <g id="flavour" fill="#FF92C2"><path fill-rule="evenodd" d="M19 93Q29 88 52 83L72 34Q82 10 106 18L128 26L151 18Q175 10 185 34L205 83Q245 90 245 104C245 146 11 146 11 104Q11 97 19 93ZM60 86Q128 103 196 86L189 69Q128 82 67 69Z"/></g>
+</svg>

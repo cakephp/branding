@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Migrations — The Cake Shop · Perfect fit</title>
+  <g id="cake" fill="#EF666D"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V101Q20 83 54 75V84A48 48 0 0 0 150 84V70Q236 75 236 101V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
+  <g id="flavour" fill="#A7D883"><path fill-rule="evenodd" d="M20 78V49C20 3 236 3 236 49V78Q208 52 117 50V60.36A28 28 0 1 1 87 60.36V52Q41 57 20 78Z"/></g>
+</svg>

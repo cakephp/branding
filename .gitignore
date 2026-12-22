@@ -1,0 +1,11 @@
+# The hosted gallery has its own checkout and export archive.
+/sites/
+
+# Locally installed agent skills and their dependency lock.
+/.agents/skills/
+/skills-lock.json
+
+# Preview tools and local files
+.playwright-mcp/
+.DS_Store
+Thumbs.db
