@@ -15,7 +15,7 @@ These concepts are under review. Each variation pairs a symbol with the full log
 <table>
   <tr><th>Project</th><th>Variation</th><th>Symbol</th><th>Full logo</th></tr>
   <tr>
-    <td rowspan="7"><strong>Bake</strong><br>Apricot</td>
+    <td rowspan="6"><strong>Bake</strong><br>Apricot</td>
     <td>B Oven fresh</td>
     <td align="center">
       <a href="concepts/light/b/bake.svg"><picture>
@@ -27,21 +27,6 @@ These concepts are under review. Each variation pairs a symbol with the full log
       <a href="concepts/light/b/bake-lockup.svg"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="concepts/dark/b/bake-lockup.svg">
         <img src="concepts/light/b/bake-lockup.svg" height="40" alt="Bake · B Oven fresh · full logo">
-      </picture></a>
-    </td>
-  </tr>
-  <tr>
-    <td>B4 Heat waves</td>
-    <td align="center">
-      <a href="concepts/light/b4/bake.svg"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="concepts/dark/b4/bake.svg">
-        <img src="concepts/light/b4/bake.svg" height="48" alt="Bake · B4 Heat waves · symbol">
-      </picture></a>
-    </td>
-    <td align="center">
-      <a href="concepts/light/b4/bake-lockup.svg"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="concepts/dark/b4/bake-lockup.svg">
-        <img src="concepts/light/b4/bake-lockup.svg" height="40" alt="Bake · B4 Heat waves · full logo">
       </picture></a>
     </td>
   </tr>
@@ -630,6 +615,8 @@ These concepts are under review. Each variation pairs a symbol with the full log
 - **CakePHP** · Use the framework logo for [light backgrounds](logos/cakephp-logo-light.svg) or [dark backgrounds](logos/cakephp-logo-dark.svg).
 - **Project logos** · Choose the [light](concepts/light/) or [dark](concepts/dark/) folder to match the background. Each design has a symbol and a full logo including the project name.
 - **Monochrome** · The [source folders](concepts/) contain the one-colour versions. For example, Bake’s *Oven fresh* comes as a [symbol](concepts/b/bake.svg) and a [full logo](concepts/b/bake-lockup.svg).
+
+The project names use Gotham Bold converted to SVG paths. Capital letters are about 54% of the standard cake’s width, with a gap of about 22% of that width between the cake and the name. You can display, resize and export the logos without installing the font. The font file is not included.
 
 The Cake Shop designs share the red cake and use one flavour colour for each project. Keep the SVG proportions and the gaps between the layers intact. Check the symbol at 16 px before using it as an icon.
 

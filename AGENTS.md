@@ -14,6 +14,7 @@
 - `logos/` holds the CakePHP framework logo for light and dark backgrounds. Keep it as the anchor for the project family. Treat project variations as proposals until approved.
 - `concepts/<design>/<project>.svg` is the monochrome symbol. Its matching full logo is `<project>-lockup.svg`. The design directory identifies a variation within a project. Use the gallery for the display name and order.
 - Use the existing 256-unit symbol canvas and outlined wordmarks. Preserve the `cake`, `flavour` and, for full logos, `letters` groups with the source fill `#171616`. Include a descriptive SVG title.
+- Reuse the same `letters` group and canvas width across variations of a project. For a new name, set it in Gotham Bold with kerning, convert it to paths and keep the font file out of the repository. Use a 116-unit cap height and a baseline at y=186. Start the lettering at x=283, leaving 47 units after the standard cake body. Add 16 units of right padding and round the canvas width up to the nearest unit.
 - For The Cake Shop, keep the red cake silhouette and use the project's flavour colour for one distinguishing feature. Check the mark in monochrome and at 16, 24 and 32 px.
 - Edit the source SVGs, the flavour colours in `index.html` and the shared palette in `scripts/build.php`. Run `php scripts/build.php` and include the generated files in `concepts/light/` and `concepts/dark/`. Remove obsolete variants from both folders when retiring a source.
 
