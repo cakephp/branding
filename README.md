@@ -9,6 +9,8 @@ Logos, visual assets and brand guidelines for CakePHP and its ecosystem.
 
 ## Project logos
 
+[Open The Cake Shop](https://cakephp-cake-shop-studies.josbeir.chatgpt.site) to compare designs, pick a favourite for each project and share your picks as an image.
+
 These concepts are under review. Each variation pairs a symbol with the full logo, including the project name. Select either preview to open its SVG for a light background.
 
 <!-- gallery:start -->
