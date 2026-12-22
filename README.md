@@ -614,13 +614,15 @@ These concepts are under review. Each variation pairs a symbol with the full log
 
 ## Using the assets
 
+The colour logos follow the HEX values in [CakePHP’s brand colours](https://cakephp.org/logos). Use CakePHP red (`#D33C43`) on both backgrounds. The lettering paired with red is charcoal (`#404041`) on light backgrounds and white (`#FFFFFF`) on dark backgrounds.
+
 - **CakePHP** · Use the framework logo for [light backgrounds](logos/cakephp-logo-light.svg) or [dark backgrounds](logos/cakephp-logo-dark.svg).
 - **Project logos** · Choose the [light](concepts/light/) or [dark](concepts/dark/) folder to match the background. Each design has a symbol and a full logo including the project name.
 - **Monochrome** · The [source folders](concepts/) contain the one-colour versions. For example, Bake’s *Oven fresh* comes as a [symbol](concepts/b/bake.svg) and a [full logo](concepts/b/bake-lockup.svg).
 
 The project names use Gotham Bold converted to SVG paths. Capital letters are about 54% of the standard cake’s width, with a gap of about 22% of that width between the cake and the name. You can display, resize and export the logos without installing the font. The font file is not included.
 
-The Cake Shop designs share the red cake and use one flavour colour for each project. Keep the SVG proportions and the gaps between the layers intact. Check the symbol at 16 px before using it as an icon.
+The Cake Shop designs share the red cake and use one flavour colour for each project. Each flavour has separate light and dark shades, defined as `--day` and `--night` in [the gallery](index.html). Choose the shade for the intended background and keep the gaps between the layers intact so the symbol stays recognisable at 16 px.
 
 ## Working locally
 

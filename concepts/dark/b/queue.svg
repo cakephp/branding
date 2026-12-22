@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
   <title id="title">Queue — The Cake Shop</title>
-  <g id="cake" fill="#EF666D"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V115Q20 89 128 89Q236 89 236 115V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
+  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V115Q20 89 128 89Q236 89 236 115V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
   <g id="flavour" fill="#64CFF7"><path fill-rule="evenodd" d="M25 81V43L81 10.67V67Q51 70 25 81ZM100 66V43L156 10.67V66Q128 64 100 66ZM175 67V43L231 10.67V81Q203 70 175 67Z"/></g>
 </svg>

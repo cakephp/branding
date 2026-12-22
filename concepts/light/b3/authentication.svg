@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
   <title id="title">Authentication — The Cake Shop · study 3</title>
-  <g id="cake" fill="#D43D44"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V96Q20 73 70 62C70 88 84 96 87 109Q56 130 48 160Q20 150 20 135ZM208 174Q203 130 169 109C172 96 186 88 186 62Q236 73 236 96V150Q229 164 208 174Z"/></g>
+  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V96Q20 73 70 62C70 88 84 96 87 109Q56 130 48 160Q20 150 20 135ZM208 174Q203 130 169 109C172 96 186 88 186 62Q236 73 236 96V150Q229 164 208 174Z"/></g>
   <g id="flavour" fill="#3157BE"><path fill-rule="evenodd" d="M66 166Q66 120 128 120Q188 120 190 169L119 150V171ZM83 55A45 45 0 1 0 173 55A45 45 0 1 0 83 55Z"/></g>
 </svg>

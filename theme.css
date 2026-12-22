@@ -1,5 +1,6 @@
 :root {
   color-scheme: dark;
+  --gutter: clamp(1rem, 2.5vw, 3rem);
   --page: #111113;
   --card: #1c1c20;
   --ink: #f7f5f4;
@@ -7,7 +8,8 @@
   --line: #38383e;
   --control: #26262b;
   --control-border: #56565e;
-  --red: #ff777d;
+  --red: #D33C43;
+  --hover-ink: #fff;
   color: var(--ink);
   background: var(--page);
 }
@@ -16,29 +18,36 @@
   color-scheme: light;
   --page: #fcfbf8;
   --card: #fff;
-  --ink: #191819;
+  --ink: #404041;
   --muted: #575453;
   --line: #dedbd6;
   --control: #fff;
   --control-border: #a7a4a0;
-  --red: #ae2532;
+  --hover-ink: var(--red);
 }
 
 :focus-visible { outline: 2px solid var(--red); outline-offset: 3px }
 
 * { box-sizing: border-box }
 body { margin: 0; font: 1rem/1.5 system-ui, sans-serif }
-main { margin: 2rem 0 4rem; padding-inline: clamp(1rem, 2.5vw, 3rem) }
-header, nav, .tools, .project {
+main { margin: 2rem 0 2.5rem; padding-inline: var(--gutter) }
+header, .tools, .project {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: .5rem 1.5rem;
 }
 header { gap: 1.25rem }
-nav { font-size: .925rem }
+.repository {
+  display: grid;
+  place-items: center;
+  margin-inline-start: auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
 a { color: inherit; text-underline-offset: .24em }
-a:hover, a:focus-visible { color: var(--red) }
+a:hover, a:focus-visible { color: var(--hover-ink); text-decoration-color: var(--red) }
 h1 { margin: 0; font-size: 1.6rem; letter-spacing: -.04em; line-height: 1.1 }
 h2 { margin: 0; font-size: 1.6rem; letter-spacing: -.035em; line-height: 1.25 }
 img { display: block; max-width: 100% }
@@ -69,9 +78,9 @@ button:enabled:hover { border-color: var(--red) }
 .picks { margin-left: auto; display: flex; align-items: center; gap: .55rem }
 #count { color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums }
 #clear { background: none; border-color: transparent; padding-inline: .35rem }
-#clear:enabled:hover { color: var(--red) }
+#clear:enabled:hover { color: var(--hover-ink); text-decoration: underline }
 #copy { color: var(--page); background: var(--ink); border-color: transparent }
-#copy:enabled:hover { background: var(--red) }
+#copy:enabled:hover { background: var(--red); color: #fff }
 #download { display: grid; place-items: center; width: 2.4rem; padding: 0 }
 #feedback:not(:empty) {
   position: absolute;
@@ -159,7 +168,7 @@ article:has([aria-pressed="true"]) {
   border-color: transparent;
 }
 .caption .copy-card:hover { color: var(--ink); background: var(--control) }
-.caption button[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: var(--page) }
+.caption button[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff }
 h3 {
   margin: 0;
   text-align: left;
@@ -178,9 +187,35 @@ article a:hover, article a:focus-visible { outline: 2px solid var(--red); outlin
 article a:first-of-type img { width: var(--size, 112px) }
 article a:last-of-type img { height: 54px; width: 100%; object-fit: contain }
 main:has(#dark:checked):has(#mono:checked) article img { filter: brightness(0) invert(1) }
-footer { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1.5rem }
-footer nav + h2 { margin-top: 1.5rem }
-footer h2 { font-size: 1.25rem; margin-bottom: .75rem }
+
+footer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem 1rem;
+  padding: 2rem var(--gutter);
+  border-top: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  font-size: .875rem;
+}
+footer nav { display: grid; justify-items: start }
+footer h2 {
+  margin-bottom: .5rem;
+  font-size: inherit;
+  line-height: 1.5;
+  letter-spacing: normal;
+  color: var(--ink);
+}
+footer a { padding-block: .25rem; text-decoration: none }
+footer a:hover, footer a:focus-visible { text-decoration: underline }
+.footer-brand { width: fit-content; padding-top: 0 }
+.footer-brand img { margin-bottom: .75rem }
+
+@media (max-width: 42rem) {
+  footer { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 1.5rem }
+  footer a { padding-block: .4rem }
+}
 
 @media (max-width: 71rem) {
   .variations { grid-auto-columns: calc((100% - 2 * var(--gap)) / 3) }
@@ -192,6 +227,11 @@ footer h2 { font-size: 1.25rem; margin-bottom: .75rem }
 }
 @media (max-width: 37rem) {
   .variations { grid-auto-columns: min(100%, max(16rem, 84%)); --gap: .75rem }
+}
+@media (max-width: 29rem) {
+  header { gap: .5rem }
+  #brand { width: 34vw }
+  h1 { font-size: clamp(1rem, 5vw, 1.4rem) }
 }
 @media (max-width: 699px) {
   main { margin-top: 1.4rem }

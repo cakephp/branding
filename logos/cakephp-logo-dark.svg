@@ -2,8 +2,8 @@
   <title>CakePHP framework logo</title>
   <!-- Artwork from https://cakephp.org/v2/img/logos/CakePHP_Logo.svg -->
   <style>
-    .lettering { fill: #f0f3f6; }
-    .brand-red { fill: #ef666d; }
+    .lettering { fill: #FFFFFF; }
+    .brand-red { fill: #D33C43; }
 
   </style>
   <g class="brand-red" transform="scale(0.7)">

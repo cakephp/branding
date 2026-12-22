@@ -8,9 +8,10 @@ if (PHP_SAPI !== 'cli') {
 }
 
 const ROOT = __DIR__ . '/..';
+const CAKE_RED = '#D33C43';
 const THEMES = [
-    'light' => ['cake' => '#D43D44', 'letters' => '#191819', 'accent' => 'day'],
-    'dark' => ['cake' => '#EF666D', 'letters' => '#FFFFFF', 'accent' => 'night'],
+    'light' => ['letters' => '#404041', 'accent' => 'day'],
+    'dark' => ['letters' => '#FFFFFF', 'accent' => 'night'],
 ];
 
 function readFileContents(string $path): string
@@ -46,7 +47,7 @@ function colourVersions(string $path, string $swatch): array
         if (!preg_match("/--$property\\s*:\\s*(#[0-9a-f]{6})\\b/i", $swatch, $match)) {
             throw new RuntimeException("Missing --$property colour for $path");
         }
-        $colours = ['cake' => $base['cake'], 'flavour' => $match[1]];
+        $colours = ['cake' => CAKE_RED, 'flavour' => $match[1]];
         if (str_ends_with($path, '-lockup.svg')) {
             $colours['letters'] = $base['letters'];
         }
