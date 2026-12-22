@@ -38,16 +38,26 @@ function previewCell(string $path, string $description, int $height): string
     HTML;
 }
 
-function colourVersions(string $path, string $swatch): array
+function accentColours(string $project, string $swatch): array
+{
+    $accents = [];
+    foreach (THEMES as $theme => $base) {
+        $property = $base['accent'];
+        if (!preg_match("/--$property\\s*:\\s*(#[0-9a-f]{6})\\b/i", $swatch, $match)) {
+            throw new RuntimeException("Missing --$property colour for $project");
+        }
+        $accents[$theme] = $match[1];
+    }
+
+    return $accents;
+}
+
+function colourVersions(string $path, array $accents): array
 {
     $master = readFileContents("concepts/$path");
     $versions = [];
     foreach (THEMES as $theme => $base) {
-        $property = $base['accent'];
-        if (!preg_match("/--$property\\s*:\\s*(#[0-9a-f]{6})\\b/i", $swatch, $match)) {
-            throw new RuntimeException("Missing --$property colour for $path");
-        }
-        $colours = ['cake' => CAKE_RED, 'flavour' => $match[1]];
+        $colours = ['cake' => CAKE_RED, 'flavour' => $accents[$theme]];
         if (str_ends_with($path, '-lockup.svg')) {
             $colours['letters'] = $base['letters'];
         }
@@ -77,14 +87,20 @@ function renderAssets(DOMDocument $gallery): array
         '<table>',
         '  <tr><th>Project</th><th>Variation</th><th>Symbol</th><th>Full logo</th></tr>',
     ];
+    $palette = [
+        '| Project | Flavour | Light | Dark |',
+        '| --- | --- | --- | --- |',
+    ];
     $xpath = new DOMXPath($gallery);
-    foreach ($gallery->getElementsByTagName('section') as $section) {
+    foreach ($xpath->query('//*[@id="cake-shop"]//section') as $section) {
         $project = trim($xpath->evaluate('string(.//h2)', $section));
         $flavour = $xpath->query('.//span[@class="flavour"]', $section)->item(0);
         $cards = $section->getElementsByTagName('article');
         if (!$flavour || !$project || !$cards->length) {
             throw new RuntimeException('Each project needs a title, flavour and at least one card.');
         }
+        $accents = accentColours($project, $flavour->getAttribute('style'));
+        $palette[] = sprintf('| %s | %s | `%s` | `%s` |', $project, $flavour->textContent, $accents['light'], $accents['dark']);
 
         foreach ($cards as $index => $card) {
             $label = trim($xpath->evaluate('string(.//h3)', $card));
@@ -113,7 +129,7 @@ function renderAssets(DOMDocument $gallery): array
                 if ($src !== "concepts/dark/$path" || $link->getAttribute('href') !== $src || isset($files[$src])) {
                     throw new RuntimeException("Check gallery links for $project $label ($path)");
                 }
-                $files += colourVersions($path, $flavour->getAttribute('style'));
+                $files += colourVersions($path, $accents);
                 $kind = $i === 0 ? 'symbol' : 'full logo';
                 $table[] = previewCell($path, "$project · $label · $kind", $i === 0 ? 48 : 40);
             }
@@ -122,7 +138,8 @@ function renderAssets(DOMDocument $gallery): array
     }
     $table[] = '</table>';
 
-    $files['README.md'] = updateReadme($table);
+    $files['README.md'] = updateTable('README.md', 'gallery', $table);
+    $files['guidelines/colours.md'] = updateTable('guidelines/colours.md', 'flavours', $palette);
 
     return $files;
 }
@@ -140,15 +157,36 @@ function checkForOrphans(array $files): void
     }
 }
 
-function updateReadme(array $table): string
+function checkGuideLinks(DOMDocument $gallery, array $generated): void
 {
-    $readme = readFileContents('README.md');
-    $start = '<!-- gallery:start -->';
-    $end = '<!-- gallery:end -->';
+    $xpath = new DOMXPath($gallery);
+    foreach ($xpath->query('//@href | //@src') as $attribute) {
+        $url = $attribute->value;
+        if (str_starts_with($url, '#')) {
+            if (!$gallery->getElementById(substr($url, 1))) {
+                throw new RuntimeException("Missing guide section $url");
+            }
+            continue;
+        }
+        if (parse_url($url, PHP_URL_SCHEME) !== null) {
+            continue;
+        }
+        $path = rawurldecode(parse_url($url, PHP_URL_PATH));
+        if (!isset($generated[$path]) && !is_file(ROOT . '/' . $path)) {
+            throw new RuntimeException("Missing guide file $path");
+        }
+    }
+}
+
+function updateTable(string $path, string $name, array $table): string
+{
+    $readme = readFileContents($path);
+    $start = "<!-- $name:start -->";
+    $end = "<!-- $name:end -->";
     $from = strpos($readme, $start);
     $to = strpos($readme, $end);
     if ($from === false || $to === false || $from >= $to) {
-        throw new RuntimeException('Missing or misplaced gallery markers in README.md');
+        throw new RuntimeException("Missing or misplaced $name markers in $path");
     }
     return substr($readme, 0, $from + strlen($start)) . "\n"
         . implode("\n", $table) . "\n" . substr($readme, $to);
@@ -160,6 +198,7 @@ try {
     $gallery->loadHTML(readFileContents('index.html'), LIBXML_NOERROR | LIBXML_NONET);
     $changed = 0;
     $files = renderAssets($gallery);
+    checkGuideLinks($gallery, $files);
     checkForOrphans($files);
     foreach ($files as $path => $contents) {
         $file = ROOT . '/' . $path;
@@ -179,9 +218,9 @@ try {
         }
     }
     if ($check && $changed) {
-        throw new RuntimeException('Run php scripts/build.php to regenerate the previews.');
+        throw new RuntimeException('Run php scripts/build.php to regenerate the previews and documentation.');
     }
-    echo $changed ? "Files updated: $changed\n" : "Artwork and README are up to date.\n";
+    echo $changed ? "Files updated: $changed\n" : "Artwork and guide are up to date.\n";
 } catch (RuntimeException $error) {
     fwrite(STDERR, $error->getMessage() . "\n");
     exit(1);

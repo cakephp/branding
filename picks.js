@@ -1,5 +1,5 @@
 (() => {
-  const projects = document.querySelectorAll('section');
+  const projects = document.querySelectorAll('#cake-shop section');
   const count = document.querySelector('#count');
   const clear = document.querySelector('#clear');
   const copy = document.querySelector('#copy');

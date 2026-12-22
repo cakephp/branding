@@ -5,11 +5,26 @@
   </picture>
 </h1>
 
-Logos, visual assets and brand guidelines for CakePHP and its ecosystem.
+Logos and brand guidelines for CakePHP.
+
+## CakePHP brand guide
+
+[Colours](guidelines/colours.md) · [Construction and placement](guidelines/construction.md) · [Typography](guidelines/typography.md) · [Iconography](guidelines/iconography.md)
+
+Use the [artwork catalogue](logos/README.md) to find original files, tagline versions, historical examples and export instructions. Check the [CakePHP trademark and logo policy](https://cakephp.org/logos) before using the artwork.
+
+| Artwork | SVG | PNG |
+| --- | --- | --- |
+| Horizontal on light backgrounds | [Vector](logos/cakephp-logo-light.svg) | [Image](logos/cakephp-logo-light.png) |
+| Reversed on dark backgrounds | [Vector](logos/cakephp-logo-dark.svg) | [Image](logos/cakephp-logo-dark.png) |
+| Cake symbol | [Vector](logos/cakephp/favicon.svg) | [Image](logos/cakephp/favicon.png) |
+| White signature | [Vector](logos/references/cakephp-white.svg) | [Image](logos/cakephp/logo-cake%281%29.png) |
+
+[Framework references](logos/README.md#framework-references) pair eight SVG recreations with the original JPEGs, including the [vertical logo](logos/references/cakephp-vertical.svg), [inline tagline](logos/references/cakephp-tagline-inline.svg) and [3.2 Red Velvet logo](logos/references/cakephp-3.2-red-velvet-horizontal.svg).
 
 ## Project logos
 
-[Open The Cake Shop](https://cakephp-cake-shop-studies.josbeir.chatgpt.site) to compare designs, pick a favourite for each project and share your picks as an image.
+[Open The Cake Shop](https://cakephp-cake-shop-studies.josbeir.chatgpt.site/#cake-shop) to compare designs, pick a favourite for each project and share your picks as an image.
 
 These concepts are under review. Each variation pairs a symbol with the full logo, including the project name. Select either preview to open its SVG for a light background.
 
@@ -614,27 +629,27 @@ These concepts are under review. Each variation pairs a symbol with the full log
 
 ## Using the assets
 
-The colour logos follow the HEX values in [CakePHP’s brand colours](https://cakephp.org/logos). Use CakePHP red (`#D33C43`) on both backgrounds. The lettering paired with red is charcoal (`#404041`) on light backgrounds and white (`#FFFFFF`) on dark backgrounds.
+The repository’s horizontal logos and project concepts use CakePHP red (`#D33C43`) on both backgrounds. Lettering paired with red is charcoal (`#404041`) on light backgrounds and white (`#FFFFFF`) on dark backgrounds. The [original files](logos/README.md) retain their published colours.
 
 - **CakePHP** · Use the framework logo for [light backgrounds](logos/cakephp-logo-light.svg) or [dark backgrounds](logos/cakephp-logo-dark.svg).
 - **Project logos** · Choose the [light](concepts/light/) or [dark](concepts/dark/) folder to match the background. Each design has a symbol and a full logo including the project name.
 - **Monochrome** · The [source folders](concepts/) contain the one-colour versions. For example, Bake’s *Oven fresh* comes as a [symbol](concepts/b/bake.svg) and a [full logo](concepts/b/bake-lockup.svg).
 
-The project names use Gotham Bold converted to SVG paths. Capital letters are about 54% of the standard cake’s width, with a gap of about 22% of that width between the cake and the name. You can display, resize and export the logos without installing the font. The font file is not included.
+The project names use Gotham Bold. Use the supplied logos to keep the lettering and spacing consistent.
 
 The Cake Shop designs share the red cake and use one flavour colour for each project. Each flavour has separate light and dark shades, defined as `--day` and `--night` in [the gallery](index.html). Choose the shade for the intended background and keep the gaps between the layers intact so the symbol stays recognisable at 16 px.
 
 ## Working locally
 
-Run the following command from the repository root, then open [the local gallery](http://127.0.0.1:8000/) to compare designs at different sizes and backgrounds.
+Run the following command from the repository root, then open [the brand guide](http://127.0.0.1:8000/) or go directly to [The Cake Shop](http://127.0.0.1:8000/#cake-shop).
 
 ```sh
 php -S 127.0.0.1:8000
 ```
 
-The gallery uses plain HTML, CSS and JavaScript. The build script uses PHP 8.1 or later with the DOM extension.
+The guide uses plain HTML, CSS and JavaScript. The build script uses PHP 8.1 or later with the DOM extension.
 
-After editing the artwork or gallery, regenerate the colour versions and README previews. Use `--check` to verify them without writing files.
+After editing the artwork or gallery, regenerate the colour versions, README previews and [project palette](guidelines/colours.md). Use `--check` to verify these files and the guide’s local links without writing files.
 
 ```sh
 php scripts/build.php

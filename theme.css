@@ -31,17 +31,15 @@
 * { box-sizing: border-box }
 body { margin: 0; font: 1rem/1.5 system-ui, sans-serif }
 main { margin: 2rem 0 2.5rem; padding-inline: var(--gutter) }
-header, .tools, .project {
+.tools, .project {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: .5rem 1.5rem;
 }
-header { gap: 1.25rem }
 .repository {
   display: grid;
   place-items: center;
-  margin-inline-start: auto;
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -117,7 +115,7 @@ section { margin-top: 2rem; scroll-margin-top: 6rem }
   border-radius: 50%;
   background: var(--day);
 }
-main:has(#dark:checked) .flavour::before { background: var(--night) }
+:root:has(#dark:checked) .flavour::before { background: var(--night) }
 main:has(#mono:checked) .flavour::before { background: currentColor }
 
 .variations {
@@ -186,7 +184,7 @@ article a { display: grid; grid-template-columns: minmax(0, 1fr); place-items: c
 article a:hover, article a:focus-visible { outline: 2px solid var(--red); outline-offset: -2px }
 article a:first-of-type img { width: var(--size, 112px) }
 article a:last-of-type img { height: 54px; width: 100%; object-fit: contain }
-main:has(#dark:checked):has(#mono:checked) article img { filter: brightness(0) invert(1) }
+:root:has(#dark:checked):has(#mono:checked) article img { filter: brightness(0) invert(1) }
 
 footer {
   display: grid;
@@ -227,11 +225,6 @@ footer a:hover, footer a:focus-visible { text-decoration: underline }
 }
 @media (max-width: 37rem) {
   .variations { grid-auto-columns: min(100%, max(16rem, 84%)); --gap: .75rem }
-}
-@media (max-width: 29rem) {
-  header { gap: .5rem }
-  #brand { width: 34vw }
-  h1 { font-size: clamp(1rem, 5vw, 1.4rem) }
 }
 @media (max-width: 699px) {
   main { margin-top: 1.4rem }

@@ -3,21 +3,328 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Cake Shop · CakePHP ecosystem logo concepts</title>
+  <title>CakePHP Brand Guide</title>
+  <link rel="icon" href="logos/cakephp/favicon.svg">
   <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="guide.css">
 </head>
 <body>
+  <header class="masthead">
+    <a class="home" href="#overview" aria-label="CakePHP brand guide">
+      <img id="brand" src="logos/cakephp-logo-dark.svg" alt="CakePHP" width="160">
+    </a>
+    <button class="menu" type="button" aria-controls="navigation" aria-expanded="false">Menu</button>
+    <nav id="navigation" aria-label="Brand guide">
+      <a href="#overview">Overview</a>
+      <a href="#logos">Logos</a>
+      <a href="#guidelines">Guidelines</a>
+      <a href="#cake-shop">The Cake Shop</a>
+    </nav>
+    <label class="theme-switch" title="Toggle dark mode">
+      <input id="dark" type="checkbox" aria-label="Dark mode" checked>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+      </svg>
+    </label>
+    <a class="repository" href="https://github.com/cakephp/branding" target="_blank" rel="noopener"
+       aria-label="View cakephp/branding on GitHub (opens in a new tab)" title="View cakephp/branding on GitHub">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/>
+      </svg>
+    </a>
+  </header>
   <main>
-    <header>
-      <img id="brand" src="logos/cakephp-logo-dark.svg" alt="CakePHP" width="172">
+    <div id="overview" class="view guide">
+      <div class="hero">
+        <div>
+          <h1>Brand guide<span>.</span></h1>
+          <p>Logos, colours and practical guidance for the CakePHP community.</p>
+          <div class="actions">
+            <a class="primary" href="#logos">Browse logos</a>
+            <a href="#guidelines">View guidelines</a>
+          </div>
+        </div>
+        <div class="drawing" aria-hidden="true">
+          <svg viewBox="0 0 540 330" fill="none">
+            <defs>
+              <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse" x="6" y="11">
+                <path d="M22 0H0V22" stroke="currentColor" stroke-opacity=".16"/>
+              </pattern>
+            </defs>
+            <rect width="540" height="330" fill="url(#grid)"/>
+            <g stroke="currentColor" stroke-width="1" opacity=".34">
+              <path d="M116 12V318M270 0V330M424 12V318M36 93H504M36 237H504"/>
+              <path stroke-dasharray="4 5" d="M36 45H504M36 285H504M36 165H504M390 12V318"/>
+              <ellipse cx="270" cy="141" rx="154" ry="48"/>
+              <ellipse cx="270" cy="189" rx="154" ry="48"/>
+              <path d="m58 88 424 105M58 136l424 105"/>
+            </g>
+            <image x="116" y="45" width="308" height="240" href="logos/cakephp/favicon.svg"/>
+            <g stroke="currentColor" stroke-width="1.3">
+              <path d="M110 45h12m-6-6v12M418 45h12m-6-6v12M110 285h12m-6-6v12M418 285h12m-6-6v12"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="heading-row">
+        <h2>Logo downloads</h2>
+        <a href="#logos">All logos</a>
+      </div>
+      <div class="assets">
+        <figure>
+          <div class="sample paper"><img src="logos/cakephp-logo-light.svg" alt="Horizontal" loading="lazy"></div>
+          <figcaption>
+            <span>Horizontal<small>Light background</small></span>
+            <a download href="logos/cakephp-logo-light.svg" aria-label="Download Horizontal SVG">SVG</a>
+            <a download href="logos/cakephp-logo-light.png" aria-label="Download Horizontal PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample ink"><img src="logos/cakephp-logo-dark.svg" alt="Reversed" loading="lazy"></div>
+          <figcaption>
+            <span>Reversed<small>Dark background</small></span>
+            <a download href="logos/cakephp-logo-dark.svg" aria-label="Download Reversed SVG">SVG</a>
+            <a download href="logos/cakephp-logo-dark.png" aria-label="Download Reversed PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper symbol"><img src="logos/cakephp/favicon.svg" alt="Cake symbol" loading="lazy"></div>
+          <figcaption>
+            <span>Cake symbol<small>Website icon</small></span>
+            <a download href="logos/cakephp/favicon.svg" aria-label="Download Cake symbol SVG">SVG</a>
+            <a download href="logos/cakephp/favicon.png" aria-label="Download Cake symbol PNG">PNG</a>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="heading-row">
+        <h2>Project concepts</h2>
+        <a href="#cake-shop">The Cake Shop</a>
+      </div>
+      <div class="projects-preview"></div>
+    </div>
+
+    <div class="view guide" id="logos">
+      <h1>Logos</h1>
+      <p class="lead">Choose a logo for your background. Check the <a href="https://cakephp.org/logos#proper-logo">logo policy</a> before use.</p>
+      <h2>Framework</h2>
+      <div class="assets">
+        <figure>
+          <div class="sample paper"><img src="logos/cakephp-logo-light.svg" alt="Horizontal" loading="lazy"></div>
+          <figcaption>
+            <span>Horizontal<small>Light background</small></span>
+            <a download href="logos/cakephp-logo-light.svg" aria-label="Download Horizontal SVG">SVG</a>
+            <a download href="logos/cakephp-logo-light.png" aria-label="Download Horizontal PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample ink"><img src="logos/cakephp-logo-dark.svg" alt="Reversed" loading="lazy"></div>
+          <figcaption>
+            <span>Reversed<small>Dark background</small></span>
+            <a download href="logos/cakephp-logo-dark.svg" aria-label="Download Reversed SVG">SVG</a>
+            <a download href="logos/cakephp-logo-dark.png" aria-label="Download Reversed PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper symbol"><img src="logos/cakephp/favicon.svg" alt="Cake symbol" loading="lazy"></div>
+          <figcaption>
+            <span>Cake symbol<small>Website icon</small></span>
+            <a download href="logos/cakephp/favicon.svg" aria-label="Download Cake symbol SVG">SVG</a>
+            <a download href="logos/cakephp/favicon.png" aria-label="Download Cake symbol PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper"><img src="logos/cakephp/CakePHP_Logo.svg" alt="Tagline below" loading="lazy"></div>
+          <figcaption>
+            <span>Tagline below<small>CakePHP.org</small></span>
+            <a download href="logos/cakephp/CakePHP_Logo.svg" aria-label="Download Tagline below SVG">SVG</a>
+            <a download href="logos/cakephp/CakePHP_Logo.png" aria-label="Download Tagline below PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample red"><img src="logos/cakephp/cake-logo.svg" alt="Inline tagline" loading="lazy"></div>
+          <figcaption>
+            <span>Inline tagline<small>CakePHP.org</small></span>
+            <a download href="logos/cakephp/cake-logo.svg" aria-label="Download Inline tagline SVG">SVG</a>
+            <a download href="logos/cakephp/cake-logo.png" aria-label="Download Inline tagline PNG">PNG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample ink"><img src="logos/references/cakephp-white.svg" alt="White signature" loading="lazy"></div>
+          <figcaption>
+            <span>White signature<small>Dark background</small></span>
+            <a download href="logos/references/cakephp-white.svg" aria-label="Download White signature SVG">SVG</a>
+            <a download href="logos/cakephp/logo-cake(1).png" aria-label="Download White signature PNG">PNG</a>
+          </figcaption>
+        </figure>
+      </div>
+      <h2 id="framework-references">Framework references</h2>
+      <p>SVG recreations alongside the original JPGs from <a href="https://cakephp.org/logos#our-guidelines">CakePHP.org</a>.</p>
+      <div class="assets references">
+        <figure>
+          <div class="sample paper"><img src="logos/references/cakephp-horizontal.svg" alt="CakePHP Horizontal" loading="lazy"></div>
+          <figcaption>
+            <span>Horizontal</span>
+            <a download href="logos/references/cakephp-horizontal.svg" aria-label="Download CakePHP Horizontal SVG">SVG</a>
+            <a download href="logos/cakephp/logo-1.jpg" aria-label="Download CakePHP Horizontal JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper stacked"><img src="logos/references/cakephp-vertical.svg" alt="CakePHP Vertical" loading="lazy"></div>
+          <figcaption>
+            <span>Vertical</span>
+            <a download href="logos/references/cakephp-vertical.svg" aria-label="Download CakePHP Vertical SVG">SVG</a>
+            <a download href="logos/cakephp/logo-2.jpg" aria-label="Download CakePHP Vertical JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper"><img src="logos/references/cakephp-tagline-below.svg" alt="CakePHP Tagline below" loading="lazy"></div>
+          <figcaption>
+            <span>Tagline below</span>
+            <a download href="logos/references/cakephp-tagline-below.svg" aria-label="Download CakePHP Tagline below SVG">SVG</a>
+            <a download href="logos/cakephp/logo-3.jpg" aria-label="Download CakePHP Tagline below JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper"><img src="logos/references/cakephp-tagline-inline.svg" alt="CakePHP Inline tagline" loading="lazy"></div>
+          <figcaption>
+            <span>Inline tagline</span>
+            <a download href="logos/references/cakephp-tagline-inline.svg" aria-label="Download CakePHP Inline tagline SVG">SVG</a>
+            <a download href="logos/cakephp/logo-4.jpg" aria-label="Download CakePHP Inline tagline JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper"><img src="logos/references/cakephp-3.2-horizontal.svg" alt="CakePHP 3.2 horizontal" loading="lazy"></div>
+          <figcaption>
+            <span>3.2 horizontal</span>
+            <a download href="logos/references/cakephp-3.2-horizontal.svg" aria-label="Download CakePHP 3.2 horizontal SVG">SVG</a>
+            <a download href="logos/cakephp/logo-5.jpg" aria-label="Download CakePHP 3.2 horizontal JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper stacked"><img src="logos/references/cakephp-3.2-vertical.svg" alt="CakePHP 3.2 vertical" loading="lazy"></div>
+          <figcaption>
+            <span>3.2 vertical</span>
+            <a download href="logos/references/cakephp-3.2-vertical.svg" aria-label="Download CakePHP 3.2 vertical SVG">SVG</a>
+            <a download href="logos/cakephp/logo-6.jpg" aria-label="Download CakePHP 3.2 vertical JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper"><img src="logos/references/cakephp-3.2-red-velvet-horizontal.svg" alt="CakePHP 3.2 Red Velvet horizontal" loading="lazy"></div>
+          <figcaption>
+            <span>3.2 Red Velvet horizontal</span>
+            <a download href="logos/references/cakephp-3.2-red-velvet-horizontal.svg" aria-label="Download CakePHP 3.2 Red Velvet horizontal SVG">SVG</a>
+            <a download href="logos/cakephp/logo-7.jpg" aria-label="Download CakePHP 3.2 Red Velvet horizontal JPG">JPG</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper stacked"><img src="logos/references/cakephp-3.2-red-velvet-vertical.svg" alt="CakePHP 3.2 Red Velvet vertical" loading="lazy"></div>
+          <figcaption>
+            <span>3.2 Red Velvet vertical</span>
+            <a download href="logos/references/cakephp-3.2-red-velvet-vertical.svg" aria-label="Download CakePHP 3.2 Red Velvet vertical SVG">SVG</a>
+            <a download href="logos/cakephp/logo-8.jpg" aria-label="Download CakePHP 3.2 Red Velvet vertical JPG">JPG</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="view guide" id="guidelines">
+      <h1>Guidelines</h1>
+      <nav class="contents" aria-label="Guideline topics">
+        <a href="#colours">Colours</a>
+        <a href="#construction">Construction</a>
+        <a href="#typography">Typography</a>
+        <a href="#iconography">Iconography</a>
+      </nav>
+      <h2 id="colours">Colours</h2>
+      <p>Keep the cake red on both backgrounds. Pair it with charcoal lettering on light surfaces and white lettering on dark ones.</p>
+      <div class="swatches">
+        <div style="background:#D33C43;color:white">
+          <h3>CakePHP red</h3>
+          <code>#D33C43</code>
+          <span>RGB 211, 60, 67</span>
+          <span>CMYK 11, 91, 75, 2</span>
+          <span>Pantone 1797 C</span>
+        </div>
+        <div style="background:#404041;color:white">
+          <h3>Charcoal</h3>
+          <code>#404041</code>
+          <span>RGB 64, 64, 65</span>
+          <span>CMYK 0, 0, 0, 90</span>
+          <span>Pantone 446 C</span>
+        </div>
+        <div class="paper">
+          <h3>White</h3>
+          <code>#FFFFFF</code>
+          <span>RGB 255, 255, 255</span>
+          <span>CMYK 0, 0, 0, 0</span>
+          <span>Reversed lettering</span>
+        </div>
+      </div>
+      <h3 class="subheading">Project flavours</h3>
+      <p>Each project has one accent with separate shades for light and dark backgrounds.</p>
+      <div class="flavours"></div>
+
+      <h2 id="construction">Construction</h2>
+      <div class="pair">
+        <figure class="technical">
+          <img loading="lazy" src="logos/cakephp/logo-grid.png" alt="The ellipses and diagonal cuts that form the cake">
+          <figcaption>Framework geometry · <a href="https://cakephp.org/pages/rebranding">Design archive</a></figcaption>
+        </figure>
+        <div>
+          <h3>Give the cake room</h3>
+          <p>Scale the whole logo together and leave space around it. Keep the gap between the layers visible.</p>
+          <h3>Small spaces</h3>
+          <p>Use the <a href="#logos">cake symbol</a> in browser tabs, toolbars and avatars. Check that you can still recognise the slice at its final size.</p>
+          <div class="symbol-sizes" aria-hidden="true">
+            <img src="logos/cakephp/favicon.svg" alt="" width="72">
+            <img src="logos/cakephp/favicon.svg" alt="" width="32">
+            <img src="logos/cakephp/favicon.svg" alt="" width="24">
+            <img src="logos/cakephp/favicon.svg" alt="" width="16">
+          </div>
+        </div>
+      </div>
+      <div class="examples-grid">
+        <figure>
+          <div class="sample paper clearance"><img src="logos/cakephp-logo-light.svg" alt="The full signature surrounded by a clear margin"></div>
+          <figcaption>Use clear space</figcaption>
+        </figure>
+        <figure>
+          <div class="sample paper crowded"><img src="logos/cakephp-logo-light.svg" alt="An example of text crowding the edge of a logo"></div>
+          <figcaption>Avoid crowding the mark</figcaption>
+        </figure>
+      </div>
+      <h2 id="typography">Typography</h2>
+      <div class="pair">
+        <div class="specimen sample paper">
+          <img src="logos/cakephp-logo-light.svg" alt="CakePHP framework wordmark">
+          <img src="concepts/light/b/bake-lockup.svg" alt="Bake project logo in Gotham Bold">
+        </div>
+        <div>
+          <h3>CakePHP wordmark</h3>
+          <p>Use the <a href="#logos">supplied logo</a> to preserve the lettering, spacing and colour change at PHP. In running text, write <strong>CakePHP</strong> as one word.</p>
+          <h3>Project names</h3>
+          <p>Project names use Gotham Bold. Keep the lettering and spacing consistent across variations.</p>
+          <h3>Headings and body text</h3>
+          <p>Use a system sans serif for the interface. Set headings in bold, body copy in regular and code in monospace.</p>
+        </div>
+      </div>
+      <h2 id="iconography">Iconography</h2>
+      <p>Use flat shapes and open gaps to suggest light and depth. Give each project one baking detail that still makes sense in a single colour.</p>
+      <div class="icon-study">
+        <img src="logos/cakephp/iconography.jpg" alt="CakePHP’s chef, baking tools and slice illustrations" loading="lazy">
+        <div>
+          <img src="concepts/b/bake.svg" alt="Bake in monochrome" width="72">
+          <img src="concepts/b/bake.svg" alt="Bake at 32 pixels" width="32">
+          <img src="concepts/b/bake.svg" alt="Bake at 24 pixels" width="24">
+          <img src="concepts/b/bake.svg" alt="Bake at 16 pixels" width="16">
+        </div>
+      </div>
+    </div>
+
+    <div class="view" id="cake-shop">
       <h1>The Cake Shop</h1>
-      <a class="repository" href="https://github.com/cakephp/branding" target="_blank" rel="noopener"
-         aria-label="View cakephp/branding on GitHub (opens in a new tab)" title="View cakephp/branding on GitHub">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/>
-        </svg>
-      </a>
-    </header>
+      <p class="shop-note">Project concepts under review. Pick one design per project to share as an image.</p>
     <div class="tools" role="group" aria-label="Gallery settings">
       <label>Symbol size
         <select id="size">
@@ -26,7 +333,6 @@
         </select>
       </label>
       <label><input id="mono" type="checkbox"> Monochrome</label>
-      <label><input id="dark" type="checkbox" checked> Dark mode</label>
       <div class="picks" role="group" aria-label="Share your picks">
         <span id="count" aria-live="polite">0 of 8 picked</span>
         <button id="clear" type="button" disabled>Clear</button>
@@ -306,27 +612,46 @@
         </article>
       </div>
     </section>
+    </div>
   </main>
   <footer>
     <a class="footer-brand" href="#top">
       <img src="logos/cakephp-logo-dark.svg" alt="CakePHP" width="132">
       Back to top
     </a>
-    <nav aria-labelledby="review-sheets">
+    <nav aria-label="Brand resources">
+      <h2>Brand resources</h2>
+      <a href="#logos">Logo library</a>
+      <a href="#guidelines">Guidelines</a>
+      <a href="#colours">Colour palette</a>
+    </nav>
+    <nav aria-label="CakePHP links">
+      <h2>CakePHP</h2>
+      <a href="https://cakephp.org/logos">Trademark policy</a>
+      <a href="https://cakephp.org/pages/rebranding">Design history</a>
+      <a href="https://github.com/cakephp/branding">GitHub repository</a>
+    </nav>
+    <nav aria-label="Project concepts">
+      <h2>The Cake Shop</h2>
+      <a href="#cake-shop">Compare designs</a>
+      <a href="#review-sheets">Review sheets</a>
+      <a href="#first-round">First round</a>
+    </nav>
+    <nav class="shop-links" aria-labelledby="review-sheets">
       <h2 id="review-sheets">Review sheets</h2>
       <a href="concepts/family.png">All eight logos</a>
       <a href="concepts/family-sizes.png">Size tests</a>
       <a href="concepts/variations.png">Design details</a>
       <a href="concepts/extra-variations.png" title="Queue, Migrations, Authorization and Bake">Extra variations</a>
     </nav>
-    <nav aria-labelledby="project-studies">
+    <nav class="shop-links" aria-labelledby="project-studies">
       <h2 id="project-studies">Project studies</h2>
       <a href="concepts/bake-heat.png">Bake</a>
       <a href="concepts/chronos.png">Chronos</a>
       <a href="concepts/elastic-search.png">ElasticSearch</a>
       <a href="concepts/migrations.png">Migrations</a>
     </nav>
-    <nav aria-labelledby="first-round">
+    <nav class="shop-links" aria-labelledby="first-round">
       <h2 id="first-round">First round</h2>
       <a href="concepts/overview.png">Monochrome</a>
       <a href="concepts/comparison.png">Colour comparison</a>
@@ -334,32 +659,7 @@
       <a href="concepts/sizes.png">Size tests</a>
     </nav>
   </footer>
-  <script>
-    const mono = document.querySelector('#mono');
-    const dark = document.querySelector('#dark');
-    const size = document.querySelector('#size');
-    const brands = document.querySelectorAll('#brand, .footer-brand img');
-    const artwork = [...document.querySelectorAll('article a')].map(link => ({
-      link,
-      file: link.getAttribute('href').slice('concepts/dark/'.length)
-    }));
-
-    function updateArtwork() {
-      const theme = dark.checked ? 'dark' : 'light';
-      const folder = mono.checked ? '' : theme + '/';
-      for (const brand of brands) brand.src = `logos/cakephp-logo-${theme}.svg`;
-      document.documentElement.style.setProperty('--size', size.value);
-      for (const {link, file} of artwork) {
-        const path = 'concepts/' + folder + file;
-        if (link.getAttribute('href') === path) continue;
-        link.href = path;
-        link.querySelector('img').src = path;
-      }
-    }
-
-    document.querySelector('.tools').addEventListener('change', updateArtwork);
-    window.addEventListener('pageshow', updateArtwork);
-  </script>
+  <script src="guide.js"></script>
   <script src="picks.js"></script>
 </body>
 </html>
