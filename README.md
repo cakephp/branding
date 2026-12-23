@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-Logos and brand guidelines for CakePHP.
+[Open the CakePHP brand guide](https://cakephp.github.io/branding/) to browse logos, download artwork and check usage guidelines.
 
 ## CakePHP brand guide
 
@@ -24,7 +24,7 @@ Use the [artwork catalogue](logos/README.md) to find original files, tagline ver
 
 ## Project logos
 
-[Open The Cake Shop](https://cakephp-cake-shop-studies.josbeir.chatgpt.site/#cake-shop) to compare designs, pick a favourite for each project and share your picks as an image.
+[Open The Cake Shop](https://cakephp.github.io/branding/#cake-shop) to compare designs, pick a favourite for each project and share your picks as an image.
 
 These concepts are under review. Each variation pairs a symbol with the full logo, including the project name. Select either preview to open its SVG for a light background.
 
@@ -655,5 +655,7 @@ After editing the artwork or gallery, regenerate the colour versions, README pre
 php scripts/build.php
 php scripts/build.php --check
 ```
+
+Commit the generated files with your changes. The [Brand guide workflow](.github/workflows/pages.yml) runs the same check on pull requests and pushes to `main`. After a successful check on `main`, it publishes the static guide to GitHub Pages.
 
 See [AGENTS.md](AGENTS.md) for the asset naming conventions and review checklist.
