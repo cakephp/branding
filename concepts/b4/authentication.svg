@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Authentication — The Cake Shop · B4 Blueberry loop</title>
+  <g id="cake" fill="#171616">
+    <path d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/>
+    <path fill-rule="evenodd" d="M20 135V117C20 59 64 16 127 12A13 13 0 0 1 129 38C85 41 57 70 54 109Q52 143 37 154Q20 145 20 135ZM171 47A13 13 0 0 1 184 24C220 44 236 72 236 108V150Q229 164 210 174.38L151 158.57C191 135 210 110 201 82Q194 59 171 47ZM99 170Q122 138 117 111A10 10 0 0 1 137 107Q139 148 119 171Z"/>
+  </g>
+  <g id="flavour" fill="#171616">
+    <path fill-rule="evenodd" d="M56 163C83 138 61 74 119 58C173 43 198 101 165 133A12 12 0 0 1 147 117C165 97 147 74 125 82C92 94 118 135 83 168Z"/>
+  </g>
+</svg>
