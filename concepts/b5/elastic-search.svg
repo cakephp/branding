@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">ElasticSearch — The Cake Shop · Quick look</title>
+  <g id="cake" fill="#171616">
+    <path d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/>
+    <path d="M20 135V112Q20 100 41 87.58A66 66 0 0 0 120.36 120.78L143.13 143.56A30 30 0 0 0 185.56 101.13L170 85.57Q222 91 236 112V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/>
+  </g>
+  <g id="flavour" fill="#171616">
+    <path fill-rule="evenodd" d="M143.84 82.04L174.25 112.45A14 14 0 0 1 154.45 132.25L124.04 101.84A50 50 0 1 1 143.84 82.04ZM73 58a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z"/>
+  </g>
+</svg>
