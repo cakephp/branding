@@ -24,6 +24,16 @@
       "name": "Profile"
     },
     {
+      "id": "b4",
+      "code": "B4",
+      "name": "Blueberry loop"
+    },
+    {
+      "id": "b5",
+      "code": "B5",
+      "name": "Who’s there?"
+    },
+    {
       "id": "a",
       "code": "A",
       "name": "The Clever Cut"
