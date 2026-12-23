@@ -1,0 +1,14 @@
+---
+import { projects } from '../data/site';
+import GalleryToolbar from './GalleryToolbar.astro';
+import ProjectRow from './ProjectRow.astro';
+const all = await projects();
+---
+
+<GalleryToolbar total={all.length} />
+{all.map((project) => (
+  <ProjectRow project={project} />
+))}
+<script>
+  import '../scripts/gallery';
+</script>

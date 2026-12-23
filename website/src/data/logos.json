@@ -1,0 +1,96 @@
+{
+  "framework": [
+    {
+      "name": "Horizontal",
+      "caption": "Light background",
+      "surface": "paper",
+      "svg": "cakephp-logo-light.svg",
+      "image": "cakephp-logo-light.png"
+    },
+    {
+      "name": "Reversed",
+      "caption": "Dark background",
+      "surface": "ink",
+      "svg": "cakephp-logo-dark.svg",
+      "image": "cakephp-logo-dark.png"
+    },
+    {
+      "name": "Cake symbol",
+      "caption": "Website icon",
+      "surface": "paper symbol",
+      "svg": "cakephp/favicon.svg",
+      "image": "cakephp/favicon.png"
+    },
+    {
+      "name": "Tagline below",
+      "caption": "CakePHP.org",
+      "surface": "paper",
+      "svg": "cakephp/CakePHP_Logo.svg",
+      "image": "cakephp/CakePHP_Logo.png"
+    },
+    {
+      "name": "Inline tagline",
+      "caption": "CakePHP.org",
+      "surface": "red",
+      "svg": "cakephp/cake-logo.svg",
+      "image": "cakephp/cake-logo.png"
+    },
+    {
+      "name": "White signature",
+      "caption": "Dark background",
+      "surface": "ink",
+      "svg": "references/cakephp-white.svg",
+      "image": "cakephp/logo-cake(1).png"
+    }
+  ],
+  "references": [
+    {
+      "name": "Horizontal",
+      "surface": "paper",
+      "svg": "references/cakephp-horizontal.svg",
+      "image": "cakephp/logo-1.jpg"
+    },
+    {
+      "name": "Vertical",
+      "surface": "paper stacked",
+      "svg": "references/cakephp-vertical.svg",
+      "image": "cakephp/logo-2.jpg"
+    },
+    {
+      "name": "Tagline below",
+      "surface": "paper",
+      "svg": "references/cakephp-tagline-below.svg",
+      "image": "cakephp/logo-3.jpg"
+    },
+    {
+      "name": "Inline tagline",
+      "surface": "paper",
+      "svg": "references/cakephp-tagline-inline.svg",
+      "image": "cakephp/logo-4.jpg"
+    },
+    {
+      "name": "3.2 horizontal",
+      "surface": "paper",
+      "svg": "references/cakephp-3.2-horizontal.svg",
+      "image": "cakephp/logo-5.jpg"
+    },
+    {
+      "name": "3.2 vertical",
+      "surface": "paper stacked",
+      "svg": "references/cakephp-3.2-vertical.svg",
+      "image": "cakephp/logo-6.jpg"
+    },
+    {
+      "name": "3.2 Red Velvet horizontal",
+      "surface": "paper",
+      "svg": "references/cakephp-3.2-red-velvet-horizontal.svg",
+      "image": "cakephp/logo-7.jpg"
+    },
+    {
+      "name": "3.2 Red Velvet vertical",
+      "surface": "paper stacked",
+      "svg": "references/cakephp-3.2-red-velvet-vertical.svg",
+      "image": "cakephp/logo-8.jpg"
+    }
+  ]
+}

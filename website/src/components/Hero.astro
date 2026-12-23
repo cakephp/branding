@@ -1,0 +1,23 @@
+---
+import CakeDrawing from './CakeDrawing.astro';
+import { url as link } from '../data/site';
+interface Props {
+  description: string;
+}
+---
+
+<div class="hero">
+  <div>
+    <h1>
+      Brand guide<span>.</span>
+    </h1>
+    <p>{Astro.props.description}</p>
+    <div class="actions">
+      <a class="primary" href={link('logos/')}>
+        Browse logos
+      </a>
+      <a href={link('guidelines/')}>View guidelines</a>
+    </div>
+  </div>
+  <CakeDrawing />
+</div>

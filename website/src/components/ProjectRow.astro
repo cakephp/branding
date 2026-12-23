@@ -1,0 +1,22 @@
+---
+import type { Project } from '../data/catalogue';
+import VariationCard from './VariationCard.astro';
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+---
+
+<section id={project.id} aria-labelledby={project.id + '-title'}>
+  <div class="project">
+    <h2 id={project.id + '-title'}>{project.name}</h2>
+    <span class="flavour" style={`--day:${project.colours.light};--night:${project.colours.dark}`}>
+      {project.flavour}
+    </span>
+  </div>
+  <div class="variations">
+    {project.variations.map((variation) => (
+      <VariationCard project={project} variation={variation} />
+    ))}
+  </div>
+</section>

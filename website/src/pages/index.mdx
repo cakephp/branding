@@ -1,0 +1,30 @@
+---
+layout: ../layouts/BaseLayout.astro
+title: Overview
+page: overview
+description: Logos, colours and practical guidance for the CakePHP community.
+---
+
+import LegacyLinks from '../components/LegacyLinks.astro';
+import Hero from '../components/Hero.astro';
+import LogoGrid from '../components/LogoGrid.astro';
+import ProjectPreview from '../components/ProjectPreview.astro';
+import { url as link } from '../data/site';
+
+<LegacyLinks />
+
+<Hero description={frontmatter.description} />
+
+<div class="heading-row">
+  <h2>Logo downloads</h2>
+  <a href={link('logos/')}>All logos</a>
+</div>
+
+<LogoGrid limit={3} />
+
+<div class="heading-row">
+  <h2>Project concepts</h2>
+  <a href={link('cake-shop/')}>The Cake Shop</a>
+</div>
+
+<ProjectPreview />

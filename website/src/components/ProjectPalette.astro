@@ -1,0 +1,14 @@
+---
+import { projects } from '../data/site';
+---
+
+<div class="flavours">
+  {(await projects()).map(({ name, flavour, colours }) => (
+    <div>
+      <strong>{name}</strong>
+      {flavour}
+      <code style={`--swatch:${colours.light}`}>Light {colours.light}</code>
+      <code style={`--swatch:${colours.dark}`}>Dark {colours.dark}</code>
+    </div>
+  ))}
+</div>

@@ -1,0 +1,23 @@
+---
+import { projects, topics, url } from '../data/site';
+const targets: Record<string, string> = {};
+for (const page of ['logos', 'guidelines', 'cake-shop']) targets[page] = url(page + '/');
+targets['framework-references'] = url('logos/#framework-references');
+for (const { id } of await topics()) targets[id] = url('guidelines/#' + id);
+for (const id of [
+  ...(await projects()).map((p) => p.id),
+  'review-sheets',
+  'project-studies',
+  'first-round',
+])
+  targets[id] = url('cake-shop/#' + id);
+---
+
+<script define:vars={{ targets }}>
+  function followLegacyLink() {
+    const id = location.hash.slice(1);
+    if (Object.hasOwn(targets, id)) location.replace(targets[id]);
+  }
+  followLegacyLink();
+  addEventListener('hashchange', followLegacyLink);
+</script>

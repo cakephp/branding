@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
-  <title id="title">Authorization — The Clever Cut</title>
-  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M16 123V70A112 39 0 0 1 240 70V123A112 39 0 0 1 16 123ZM121 84A43 43 0 1 0 121 110H151V129H173V110H187V129H209V84Z"/><circle cx="81" cy="97" r="15"/></g>
-  <g id="flavour" fill="#7438AB"><path fill-rule="evenodd" d="M16 150C55 192 201 192 240 150V185A112 39 0 0 1 16 185Z"/></g>
-</svg>

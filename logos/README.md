@@ -25,7 +25,7 @@ done
 
 ## Framework references
 
-These SVGs reproduce the eight layouts in [CakePHP’s logo catalogue](https://cakephp.org/logos#our-guidelines). They use the cake, wordmark and tagline from [CakePHP’s vector artwork](cakephp/CakePHP_Logo.svg) with the [guide palette](../guidelines/colours.md). The 3.2 Red Velvet release lettering was redrawn for this collection. The original JPEGs are included for comparison.
+These SVGs reproduce the eight layouts in [CakePHP’s logo catalogue](https://cakephp.org/logos#our-guidelines). They use the cake, wordmark and tagline from [CakePHP’s vector artwork](cakephp/CakePHP_Logo.svg) with the [guide palette](https://cakephp.github.io/branding/guidelines/#colours). The 3.2 Red Velvet release lettering was redrawn for this collection. The original JPEGs are included for comparison.
 
 | Layout | Vector | Original |
 | --- | --- | --- |

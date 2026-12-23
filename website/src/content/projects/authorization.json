@@ -1,0 +1,37 @@
+{
+  "name": "Authorization",
+  "order": 6,
+  "flavour": "Blackberry",
+  "colours": {
+    "light": "#7438AB",
+    "dark": "#CF9AFF"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "code": "B",
+      "name": "Keyhole"
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Crown"
+    },
+    {
+      "id": "b3",
+      "code": "B3",
+      "name": "Master key"
+    },
+    {
+      "id": "a",
+      "code": "A",
+      "name": "The Clever Cut"
+    },
+    {
+      "id": "c",
+      "code": "C",
+      "name": "Cakes at Work"
+    }
+  ]
+}

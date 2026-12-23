@@ -1,0 +1,42 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { url } from '../data/site';
+import { palette } from '../data/catalogue';
+import '../styles/theme.css';
+import '../styles/guide.css';
+interface Props {
+  frontmatter: { title: string; page: string; description: string };
+}
+const { title, page, description } = Astro.props.frontmatter;
+---
+
+<!doctype html>
+<html lang="en" id="top" style={`--red:${palette.cake}`}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page==='overview'?'CakePHP Brand Guide':title+' · CakePHP Brand Guide'}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={url('logos/cakephp/favicon.svg')} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <script is:inline>
+      try {
+        if (localStorage.getItem('cakephp.brand.theme') === 'light')
+          document.documentElement.dataset.theme = 'light';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <Header page={page} />
+    <main>
+      <div
+        id={page === 'logos' || page === 'guidelines' ? undefined : page}
+        class:list={[{ guide: page !== 'cake-shop' }]}
+      >
+        <slot />
+      </div>
+    </main>
+    <Footer shop={page === 'cake-shop'} />
+  </body>
+</html>

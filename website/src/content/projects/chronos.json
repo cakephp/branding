@@ -1,0 +1,28 @@
+{
+  "name": "Chronos",
+  "order": 7,
+  "flavour": "Lemon",
+  "colours": {
+    "light": "#B28C00",
+    "dark": "#FFD44A"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "name": "Clock"
+    },
+    {
+      "id": "b2",
+      "name": "Alarm"
+    },
+    {
+      "id": "b3",
+      "name": "Hourglass"
+    },
+    {
+      "id": "b4",
+      "name": "Sunrise"
+    }
+  ]
+}

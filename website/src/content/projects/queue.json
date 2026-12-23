@@ -1,0 +1,37 @@
+{
+  "name": "Queue",
+  "order": 4,
+  "flavour": "Blue raspberry",
+  "colours": {
+    "light": "#087DAB",
+    "dark": "#64CFF7"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "code": "B",
+      "name": "Slices"
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Slant"
+    },
+    {
+      "id": "b3",
+      "code": "B3",
+      "name": "Dollops"
+    },
+    {
+      "id": "b4",
+      "code": "B4",
+      "name": "Next up"
+    },
+    {
+      "id": "b5",
+      "code": "B5",
+      "name": "Ticket"
+    }
+  ]
+}

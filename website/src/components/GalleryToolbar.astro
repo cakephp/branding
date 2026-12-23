@@ -1,0 +1,49 @@
+---
+interface Props {
+  total: number;
+}
+---
+
+<div class="tools" role="group" aria-label="Gallery settings">
+  <label>
+    Symbol size
+    <select id="size">
+      <option>16px</option>
+      <option>24px</option>
+      <option>32px</option>
+      <option>64px</option>
+      <option selected>112px</option>
+      <option>224px</option>
+    </select>
+  </label>
+  <label>
+    <input id="mono" type="checkbox" /> Monochrome
+  </label>
+  <div class="picks" role="group" aria-label="Share your picks">
+    <span id="count" aria-live="polite">
+      0 of {Astro.props.total} picked
+    </span>
+    <button id="clear" type="button" disabled>
+      Clear
+    </button>
+    <button id="copy" type="button" disabled>
+      Copy image
+    </button>
+    <button id="download" type="button" disabled title="Download PNG" aria-label="Download picks as PNG">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+      </svg>
+    </button>
+  </div>
+  <div id="feedback" role="status"></div>
+</div>

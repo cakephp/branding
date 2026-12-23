@@ -1,0 +1,42 @@
+{
+  "name": "DebugKit",
+  "order": 2,
+  "flavour": "Raspberry",
+  "colours": {
+    "light": "#9B1070",
+    "dark": "#FF92C2"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "code": "B",
+      "name": "Ladybird"
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Open wings"
+    },
+    {
+      "id": "b3",
+      "code": "B3",
+      "name": "Four spots"
+    },
+    {
+      "id": "b4",
+      "code": "B4",
+      "name": "Beetle"
+    },
+    {
+      "id": "a",
+      "code": "A",
+      "name": "The Clever Cut"
+    },
+    {
+      "id": "c",
+      "code": "C",
+      "name": "Cakes at Work"
+    }
+  ]
+}

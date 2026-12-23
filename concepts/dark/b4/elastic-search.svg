@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
-  <title id="title">ElasticSearch — The Cake Shop · Stretch</title>
-  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V108C53 108 65 96 76 72C103 108 164 148 224 98Q236 104 236 118V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
-  <g id="flavour" fill="#58DFC0"><path fill-rule="evenodd" d="M20 70C20 11 91 -12 136 33L151 48C172 69 200 59 200 33A18 18 0 0 1 236 33C236 92 165 115 120 70L105 55C84 34 56 44 56 70A18 18 0 0 1 20 70Z"/></g>
-</svg>

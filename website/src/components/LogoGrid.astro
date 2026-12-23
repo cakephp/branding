@@ -1,0 +1,15 @@
+---
+import LogoCard from './LogoCard.astro';
+import logos from '../data/logos.json';
+interface Props {
+  collection?: keyof typeof logos;
+  limit?: number;
+}
+const { collection = 'framework', limit } = Astro.props;
+---
+
+<div class:list={['assets', { references: collection === 'references' }]}>
+  {logos[collection].slice(0, limit).map((logo) => (
+    <LogoCard {...logo} />
+  ))}
+</div>

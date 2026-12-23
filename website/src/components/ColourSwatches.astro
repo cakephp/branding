@@ -1,0 +1,27 @@
+---
+import { palette } from '../data/catalogue';
+const colours = [
+  { name: 'CakePHP red', hex: palette.cake, cmyk: '11, 91, 75, 2', note: 'Pantone 1797 C' },
+  { name: 'Charcoal', hex: palette.light, cmyk: '0, 0, 0, 90', note: 'Pantone 446 C' },
+  { name: 'White', hex: palette.dark, cmyk: '0, 0, 0, 0', note: 'Reversed lettering' },
+];
+---
+
+<div class="swatches">
+  {colours.map(({ name, hex, cmyk, note }) => (
+    <div style={{ background: hex, color: hex === palette.dark ? palette.light : palette.dark }}>
+      <h3>{name}</h3>
+      <code>{hex}</code>
+      <span>
+        RGB{' '}
+        {hex
+          .slice(1)
+          .match(/../g)!
+          .map((pair) => parseInt(pair, 16))
+          .join(', ')}
+      </span>
+      <span>CMYK {cmyk}</span>
+      <span>{note}</span>
+    </div>
+  ))}
+</div>

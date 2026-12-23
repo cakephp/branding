@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
-  <title id="title">Migrations — The Cake Shop · Flight</title>
-  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/><path fill-rule="evenodd" d="M20 135V106Q20 78 68 70Q92 80 110 114H146Q164 80 188 70Q236 78 236 106V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/></g>
-  <g id="flavour" fill="#A7D883"><path fill-rule="evenodd" d="M12 47C35 4 96 5 128 53C160 5 221 4 244 47C200 37 164 55 142 94H114C92 55 56 37 12 47Z"/></g>
-</svg>
