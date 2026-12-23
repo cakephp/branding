@@ -34,6 +34,16 @@
       "name": "Who’s there?"
     },
     {
+      "id": "b6",
+      "code": "B6",
+      "name": "In focus"
+    },
+    {
+      "id": "b7",
+      "code": "B7",
+      "name": "Familiar face"
+    },
+    {
       "id": "a",
       "code": "A",
       "name": "The Clever Cut"
