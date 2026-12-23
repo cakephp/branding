@@ -10,6 +10,6 @@
 
 ## Verification
 
-Run the [website checks](website/README.md#checks) from `website/`. Check affected downloads and old links on desktop and mobile in both themes. Inspect symbols at 16, 24 and 32 px in colour and monochrome. Preserve equal cards, horizontal scrolling, one selection per project, independent copy and combined PNG export.
+Run the [website checks](website/README.md#checks) from `website/`. Check affected downloads and old links on desktop and mobile in both themes. Inspect symbols at 16, 24 and 32 px in colour and monochrome. Keep each project's cards equally sized in a four-column grid that wraps onto new rows and uses fewer columns on smaller screens. Preserve one selection per project, independent copy and combined PNG export.
 
 Keep installed tools, local deployment checkouts, archives and credentials out of Git.

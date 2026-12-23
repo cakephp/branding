@@ -24,16 +24,33 @@ test('legacy links and the navigation keep the theme', async ({ page, isMobile }
   await expect(page).toHaveURL(/\/cake-shop\/$/);
 });
 
-test('rows scroll independently and show the matching SVG for each preview', async ({ page }) => {
+test('project grids wrap equal cards without horizontal scrolling', async ({ page, isMobile }) => {
+  await page.goto('cake-shop/');
+  const columns = isMobile ? 1 : 4;
+  for (const grid of await page.locator('.variations').all()) {
+    const cards = await grid
+      .locator('article')
+      .evaluateAll((items) => items.map((item) => item.getBoundingClientRect().toJSON()));
+    expect(await grid.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
+    expect(cards.filter((card) => card.top === cards[0].top)).toHaveLength(
+      Math.min(columns, cards.length),
+    );
+    for (const [index, card] of cards.entries()) {
+      expect(card.left).toBe(cards[index % columns].left);
+      expect(Math.abs(card.width - cards[0].width)).toBeLessThan(1);
+      expect(Math.abs(card.height - cards[0].height)).toBeLessThan(1);
+    }
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('each preview links to the matching SVG', async ({ page }) => {
   await page.goto('./#debug-kit');
   await expect(page).toHaveURL(/\/cake-shop\/#debug-kit$/);
   await expect(page.locator('section')).toHaveCount(projects.length);
   await expect(page.locator('article')).toHaveCount(projects.flatMap((p) => p.variations).length);
-  const row = page.locator('#debug-kit .variations');
-  expect(await row.evaluate((el) => el.scrollWidth > el.clientWidth)).toBe(true);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.locator('#size').selectOption('24px');
-  await expect(row.locator('img').first()).toHaveCSS('width', '24px');
+  await expect(page.locator('#debug-kit img').first()).toHaveCSS('width', '24px');
   for (const folder of ['dark/', 'light/', '']) {
     if (folder === 'light/') await page.locator('.theme-switch').click();
     if (!folder) await page.locator('#mono').check();

@@ -225,21 +225,16 @@ main:has(#mono:checked) .flavour::before {
 }
 
 .variations {
-  --gap: 1rem;
+  --columns: 4;
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: calc((100% - 3 * var(--gap)) / 4);
-  gap: var(--gap);
-  overflow-x: auto;
-  scroll-snap-type: x proximity;
-  scrollbar-color: var(--control-border) var(--page);
-  padding-bottom: 0.5rem;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 1rem;
 }
 article {
   display: grid;
   container-type: inline-size;
   grid-template-columns: minmax(0, 1fr);
-  scroll-snap-align: start;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 12px;
@@ -295,7 +290,7 @@ h3 span {
   font-weight: 500;
   margin-right: 0.4rem;
 }
-@container (max-width: 16.5rem) {
+@container (max-width: 18rem) {
   .caption {
     margin-inline: 0.25rem;
   }
@@ -384,12 +379,12 @@ footer a:focus-visible {
 
 @media (max-width: 71rem) {
   .variations {
-    grid-auto-columns: calc((100% - 2 * var(--gap)) / 3);
+    --columns: 3;
   }
 }
 @media (max-width: 55rem) {
   .variations {
-    grid-auto-columns: calc((100% - var(--gap)) / 2);
+    --columns: 2;
   }
   .picks {
     width: 100%;
@@ -401,8 +396,8 @@ footer a:focus-visible {
 }
 @media (max-width: 37rem) {
   .variations {
-    grid-auto-columns: min(100%, max(16rem, 84%));
-    --gap: 0.75rem;
+    --columns: 1;
+    gap: 0.75rem;
   }
 }
 @media (max-width: 699px) {
