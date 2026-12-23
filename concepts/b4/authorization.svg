@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Authorization — The Cake Shop · B4 All clear</title>
+  <g id="cake" fill="#171616">
+    <path d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/>
+    <path fill-rule="evenodd" d="M20 135V89C33 62 56 53 84 78Q103 98 125 82L199 35Q236 49 236 92V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135ZM59 104a12 12 0 1 1 24 0v10a12 12 0 0 1 -24 0ZM173 104a12 12 0 1 1 24 0v10a12 12 0 0 1 -24 0ZM96 105Q128 161 160 105Z"/>
+  </g>
+  <g id="flavour" fill="#171616">
+    <path fill-rule="evenodd" d="M20 64Q44 1 103 41Q154 1 225 9Q193 14 112 69Q103 75 94 68Q55 34 20 64Z"/>
+  </g>
+</svg>

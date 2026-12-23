@@ -24,6 +24,21 @@
       "name": "Master key"
     },
     {
+      "id": "b4",
+      "code": "B4",
+      "name": "All clear"
+    },
+    {
+      "id": "b5",
+      "code": "B5",
+      "name": "Gatekeeper"
+    },
+    {
+      "id": "b6",
+      "code": "B6",
+      "name": "Open sesame"
+    },
+    {
       "id": "a",
       "code": "A",
       "name": "The Clever Cut"
