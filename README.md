@@ -123,7 +123,7 @@ These concepts are under review. Each variation pairs a symbol with the full log
     </td>
   </tr>
   <tr>
-    <td rowspan="5"><strong>DebugKit</strong><br>Raspberry</td>
+    <td rowspan="6"><strong>DebugKit</strong><br>Raspberry</td>
     <td>B Ladybird</td>
     <td align="center">
       <a href="concepts/light/b/debug-kit.svg"><picture>
@@ -165,6 +165,21 @@ These concepts are under review. Each variation pairs a symbol with the full log
       <a href="concepts/light/b3/debug-kit-lockup.svg"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="concepts/dark/b3/debug-kit-lockup.svg">
         <img src="concepts/light/b3/debug-kit-lockup.svg" height="40" alt="DebugKit · B3 Four spots · full logo">
+      </picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td>B4 Beetle</td>
+    <td align="center">
+      <a href="concepts/light/b4/debug-kit.svg"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="concepts/dark/b4/debug-kit.svg">
+        <img src="concepts/light/b4/debug-kit.svg" height="48" alt="DebugKit · B4 Beetle · symbol">
+      </picture></a>
+    </td>
+    <td align="center">
+      <a href="concepts/light/b4/debug-kit-lockup.svg"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="concepts/dark/b4/debug-kit-lockup.svg">
+        <img src="concepts/light/b4/debug-kit-lockup.svg" height="40" alt="DebugKit · B4 Beetle · full logo">
       </picture></a>
     </td>
   </tr>
