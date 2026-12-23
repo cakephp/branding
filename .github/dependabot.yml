@@ -7,6 +7,13 @@ updates:
     groups:
       website:
         update-types: [minor, patch]
+    ignore:
+      # Keep the Node types aligned with website/.nvmrc.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      # Check Astro's TypeScript support before upgrading to a new major.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
