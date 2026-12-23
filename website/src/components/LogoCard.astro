@@ -1,0 +1,31 @@
+---
+import { url } from '../data/site';
+interface Props {
+  name: string;
+  caption?: string;
+  surface: string;
+  svg: string;
+  image: string;
+}
+const { name, caption, surface, svg, image } = Astro.props;
+---
+
+<figure>
+  <div class={'sample ' + surface}>
+    <img src={url('logos/' + svg)} alt={name} loading="lazy" />
+  </div>
+  <figcaption>
+    <span>
+      {name}
+      {caption && <small>{caption}</small>}
+    </span>
+    {[svg, image].map((file) => {
+      const format = file.split('.').pop()!.toUpperCase();
+      return (
+        <a download href={url('logos/' + file)} aria-label={`Download ${name} ${format}`}>
+          {format}
+        </a>
+      );
+    })}
+  </figcaption>
+</figure>

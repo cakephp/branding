@@ -1,0 +1,28 @@
+{
+  "name": "ElasticSearch",
+  "order": 8,
+  "flavour": "Mint",
+  "colours": {
+    "light": "#00816B",
+    "dark": "#58DFC0"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "name": "Magnifying glass"
+    },
+    {
+      "id": "b2",
+      "name": "Cherry pick"
+    },
+    {
+      "id": "b3",
+      "name": "Eagle eye"
+    },
+    {
+      "id": "b4",
+      "name": "Stretch"
+    }
+  ]
+}

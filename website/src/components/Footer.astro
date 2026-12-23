@@ -1,0 +1,62 @@
+---
+import { url } from '../data/site';
+interface Props {
+  shop: boolean;
+}
+const { shop } = Astro.props;
+---
+
+<footer>
+  <a class="footer-brand" href="#top">
+    <img data-themed src={url('logos/cakephp-logo-dark.svg')} alt="CakePHP" width="132" />
+    Back to top
+  </a>
+  {!shop ? (
+    <>
+      <nav aria-label="Brand resources">
+        <h2>Brand resources</h2>
+        <a href={url('logos/')}>Logo library</a>
+        <a href={url('guidelines/')}>Guidelines</a>
+        <a href={url('guidelines/#colours')}>Colour palette</a>
+      </nav>
+      <nav aria-label="CakePHP links">
+        <h2>CakePHP</h2>
+        <a href="https://cakephp.org/logos">Trademark policy</a>
+        <a href="https://cakephp.org/pages/rebranding">Design history</a>
+        <a href="https://github.com/cakephp/branding">GitHub repository</a>
+      </nav>
+      <nav aria-label="Project concepts">
+        <h2>The Cake Shop</h2>
+        <a href={url('cake-shop/')}>Compare designs</a>
+        <a href={url('cake-shop/#review-sheets')}>Review sheets</a>
+        <a href={url('cake-shop/#first-round')}>First round</a>
+      </nav>
+    </>
+  ) : (
+    <>
+      <nav class="shop-links" aria-labelledby="review-sheets">
+        <h2 id="review-sheets">Review sheets</h2>
+        <a href={url('concepts/family.png')}>All eight logos</a>
+        <a href={url('concepts/family-sizes.png')}>Size tests</a>
+        <a href={url('concepts/variations.png')}>Design details</a>
+        <a href={url('concepts/extra-variations.png')} title="Queue, Migrations, Authorization and Bake">
+          Extra variations
+        </a>
+      </nav>
+      <nav class="shop-links" aria-labelledby="project-studies">
+        <h2 id="project-studies">Project studies</h2>
+        <a href={url('concepts/bake-heat.png')}>Bake</a>
+        <a href={url('concepts/chronos.png')}>Chronos</a>
+        <a href={url('concepts/elastic-search.png')}>ElasticSearch</a>
+        <a href={url('concepts/migrations.png')}>Migrations</a>
+      </nav>
+      <nav class="shop-links" aria-labelledby="first-round">
+        <h2 id="first-round">First round</h2>
+        <a href={url('concepts/overview.png')}>Monochrome</a>
+        <a href={url('concepts/comparison.png')}>Colour comparison</a>
+        <a href={url('concepts/colour.png')}>Colour study for B</a>
+        <a href={url('concepts/sizes.png')}>Size tests</a>
+      </nav>
+    </>
+  )}
+</footer>

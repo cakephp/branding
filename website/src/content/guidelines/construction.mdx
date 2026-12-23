@@ -1,0 +1,30 @@
+---
+title: Construction
+order: 2
+---
+
+import { url as link } from '../../data/site';
+import LogoComparison from '../../components/LogoComparison.astro';
+import SizePreview from '../../components/SizePreview.astro';
+
+<div class="pair">
+  <figure class="technical">
+    <img loading="lazy" src={link('logos/cakephp/logo-grid.png')} alt="The ellipses and diagonal cuts that form the cake" />
+    <figcaption>Framework geometry · [Design archive](https://cakephp.org/pages/rebranding)</figcaption>
+  </figure>
+  <div>
+
+### Give the cake room
+
+Scale the whole logo together and leave space around it. Keep the gap between the layers visible.
+
+### Small spaces
+
+Use the <a href={link('logos/')}>cake symbol</a> in browser tabs, toolbars and avatars. Check that you can still recognise the slice at its final size.
+
+<SizePreview src="logos/cakephp/favicon.svg" />
+
+  </div>
+</div>
+
+<LogoComparison />

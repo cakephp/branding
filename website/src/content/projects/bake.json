@@ -1,0 +1,42 @@
+{
+  "name": "Bake",
+  "order": 1,
+  "flavour": "Apricot",
+  "colours": {
+    "light": "#DD7400",
+    "dark": "#FFAE53"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "code": "B",
+      "name": "Oven fresh"
+    },
+    {
+      "id": "b5",
+      "code": "B5",
+      "name": "Slow rise"
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Rolling pin"
+    },
+    {
+      "id": "b3",
+      "code": "B3",
+      "name": "Split crust"
+    },
+    {
+      "id": "a",
+      "code": "A",
+      "name": "The Clever Cut"
+    },
+    {
+      "id": "c",
+      "code": "C",
+      "name": "Cakes at Work"
+    }
+  ]
+}

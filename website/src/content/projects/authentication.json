@@ -1,0 +1,37 @@
+{
+  "name": "Authentication",
+  "order": 5,
+  "flavour": "Blueberry",
+  "colours": {
+    "light": "#3157BE",
+    "dark": "#8AB4FF"
+  },
+  "default": "b",
+  "variations": [
+    {
+      "id": "b",
+      "code": "B",
+      "name": "Fingerprint"
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Piped swirl"
+    },
+    {
+      "id": "b3",
+      "code": "B3",
+      "name": "Profile"
+    },
+    {
+      "id": "a",
+      "code": "A",
+      "name": "The Clever Cut"
+    },
+    {
+      "id": "c",
+      "code": "C",
+      "name": "Cakes at Work"
+    }
+  ]
+}

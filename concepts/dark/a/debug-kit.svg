@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
-  <title id="title">DebugKit — The Clever Cut</title>
-  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M16 123V70A112 39 0 0 1 240 70V123C240 138 216 150 171 157V145H188A9 9 0 0 0 188 127H171V116L188 106.185A9 9 0 0 0 179 90.59L161 101H137V132A9 9 0 0 1 119 132V101H95L77 90.59A9 9 0 0 0 68 106.185L85 116V127H68A9 9 0 0 0 68 145H85V157C40 150 16 138 16 123ZM102 84A26 26 0 0 1 154 84Z"/></g>
-  <g id="flavour" fill="#FF92C2"><path fill-rule="evenodd" d="M16 150C55 192 201 192 240 150V185A112 39 0 0 1 16 185Z"/></g>
-</svg>

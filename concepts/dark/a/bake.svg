@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
-  <title id="title">Bake — The Clever Cut</title>
-  <g id="cake" fill="#D33C43"><path fill-rule="evenodd" d="M16 123V70A112 39 0 0 1 240 70V123C240 139 211 151 174 157C199 121 170 99 157 91C157 104 151 113 144 116C151 80 125 61 108 56C120 95 59 102 87 157C45 150 16 139 16 123Z"/></g>
-  <g id="flavour" fill="#FFAE53"><path fill-rule="evenodd" d="M16 150C55 192 201 192 240 150V185A112 39 0 0 1 16 185Z"/></g>
-</svg>

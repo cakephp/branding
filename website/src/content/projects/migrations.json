@@ -1,0 +1,32 @@
+{
+  "name": "Migrations",
+  "order": 3,
+  "flavour": "Pistachio",
+  "colours": {
+    "light": "#57A22A",
+    "dark": "#A7D883"
+  },
+  "default": "b5",
+  "variations": [
+    {
+      "id": "b5",
+      "name": "Flight"
+    },
+    {
+      "id": "b6",
+      "name": "Perfect fit"
+    },
+    {
+      "id": "b4",
+      "name": "Up and down"
+    },
+    {
+      "id": "b7",
+      "name": "Butterfly"
+    },
+    {
+      "id": "b8",
+      "name": "Layer shift"
+    }
+  ]
+}

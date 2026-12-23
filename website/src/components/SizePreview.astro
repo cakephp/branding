@@ -1,0 +1,12 @@
+---
+import { url } from '../data/site';
+interface Props {
+  src: string;
+}
+---
+
+<div class="symbol-sizes" aria-hidden="true">
+  {[72, 32, 24, 16].map((width) => (
+    <img src={url(Astro.props.src)} width={width} alt="" />
+  ))}
+</div>

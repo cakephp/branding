@@ -1,0 +1,31 @@
+---
+import { projects, url } from '../data/site';
+import { artwork } from '../data/catalogue';
+---
+
+<div class="projects-preview">
+  {(await projects()).map((p) => (
+    <a href={url('cake-shop/#' + p.id)}>
+      <img data-themed src={url('concepts/dark/' + artwork(p.id, p.default))} alt="" loading="lazy" />
+      {p.name}
+    </a>
+  ))}
+</div>
+<style>
+  .projects-preview a {
+    display: grid;
+    justify-items: center;
+    padding: 0.9rem 0;
+    gap: 0.8rem;
+    font-size: 0.875rem;
+    text-decoration: none;
+    color: var(--muted);
+  }
+  .projects-preview a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+  .projects-preview img {
+    width: 66px;
+  }
+</style>

@@ -1,0 +1,20 @@
+---
+import { render } from 'astro:content';
+import { topics } from '../data/site';
+const sections = await topics();
+---
+
+<nav class="contents" aria-label="Guideline topics">
+  {sections.map(({ id, data }) => (
+    <a href={'#' + id}>{data.title}</a>
+  ))}
+</nav>
+{sections.map(async (topic) => {
+  const { Content } = await render(topic);
+  return (
+    <>
+      <h2 id={topic.id}>{topic.data.title}</h2>
+      <Content />
+    </>
+  );
+})}

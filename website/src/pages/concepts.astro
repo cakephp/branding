@@ -1,0 +1,16 @@
+---
+import { url } from '../data/site';
+const target = url('cake-shop/');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={'0; url=' + target} />
+    <title>The Cake Shop</title>
+  </head>
+  <body>
+    <a href={target}>Open The Cake Shop</a>
+  </body>
+</html>

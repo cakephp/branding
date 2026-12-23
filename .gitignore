@@ -9,3 +9,11 @@
 .playwright-mcp/
 .DS_Store
 Thumbs.db
+
+# Astro and local checks
+/website/node_modules/
+/website/.astro/
+/website/dist/
+/website/.public/
+/website/test-results/
+/website/playwright-report/
