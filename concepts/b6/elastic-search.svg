@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">ElasticSearch — The Cake Shop · Slice finder</title>
+  <g id="cake" fill="#171616">
+    <path d="M20 164C37 181 75 191 119 192V236C64 235 20 219 20 197ZM137 178L210 197.56Q227 190 236 179V209Q231 222 210 231.56L137 212Z"/>
+    <path d="M20 135V112Q20 102 38 93.57A71 71 0 0 0 155.94 112.31L236 133.77V150Q229 164 210 174.38L119 150V171C64 170 20 154 20 135Z"/>
+  </g>
+  <g id="flavour" fill="#171616">
+    <path fill-rule="evenodd" d="M157.97 63.16L224.14 80.9A16 16 0 0 1 215.86 111.81L149.69 94.07A55 55 0 1 1 157.97 63.16ZM73 65a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z"/>
+  </g>
+</svg>

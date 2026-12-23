@@ -13,6 +13,14 @@
       "name": "Magnifying glass"
     },
     {
+      "id": "b5",
+      "name": "Quick look"
+    },
+    {
+      "id": "b6",
+      "name": "Slice finder"
+    },
+    {
       "id": "b2",
       "name": "Cherry pick"
     },
